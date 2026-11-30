@@ -18,7 +18,7 @@ from dataclasses import dataclass
 COL_INDICE = "ventas_idx"
 DOC_META = "config/ventas"
 PARTES = 100
-DIAS_A_CONSERVAR = 180
+DIAS_A_CONSERVAR = 400   # algo más de un año: devoluciones de ventas viejas
 
 # Sucursal de Virtual Seller -> "Deposito origen" de la planilla
 DEPOSITO_POR_SUCURSAL = {"podesta": "Podesta", "fulfillment": "Full", "boedo": "LP", "general paz": "GP"}

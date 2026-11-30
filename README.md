@@ -16,7 +16,7 @@ Programa de Windows para cargar y gestionar las devoluciones de Mercado Libre.
 - **Planilla (0.2)**: *Sincronizar planilla* completa la planilla de Google Sheets con una cuenta de servicio.
   Solo completa celdas vacías y agrega ventas nuevas; nunca pisa lo escrito a mano (salvo *Pendiente* → resultado).
 - **Informe de ventas (0.3)**: en *Ajustes* se importa el CSV "Ventas ML para APP" de Virtual Seller. Se guarda en
-  Firestore repartido en 100 documentos (`ventas_idx`), se conservan 180 días. Con eso la carga convierte el ID Carrito
+  Firestore repartido en 100 documentos (`ventas_idx`), se conservan algo más de un año. Con eso la carga convierte el ID Carrito
   en Venta #, muestra el producto y completa el SKU; y la sincronización completa fecha de compra, artículo, SKU,
   depósito de origen (Sucursal) y costo, y detecta filas con el ID Carrito en "N° Venta".
 - **Detalle de la venta**: link automático al detalle de la venta en ML (usa el ID Carrito si la venta es parte de un carrito) y botón *Costo de envío* que se escribe en la planilla.

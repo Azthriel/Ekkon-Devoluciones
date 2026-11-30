@@ -56,10 +56,11 @@ def test_partes_y_busqueda():
     assert idx.articulos_del_pedido("2000099999999999") == []
 
 
-def test_combinar_conserva_180_dias():
-    viejas = {"1": V.Venta("1", "", "", dt.date(2026, 1, 1), "", "", "", 1, None)}
-    todas = V.combinar(viejas, list(cargar().values()), hoy=dt.date(2026, 11, 5))
-    assert "1" not in todas and len(todas) == 5
+def test_combinar_conserva_algo_mas_de_un_ano():
+    viejas = {"1": V.Venta("1", "", "", dt.date(2025, 9, 1), "", "", "", 1, None),
+              "2": V.Venta("2", "", "", dt.date(2026, 5, 10), "", "", "", 1, None)}
+    todas = V.combinar(viejas, list(cargar().values()), hoy=dt.date(2026, 11, 30))
+    assert "1" not in todas and "2" in todas and len(todas) == 6
 
 
 def test_planilla_se_completa_con_el_informe():
